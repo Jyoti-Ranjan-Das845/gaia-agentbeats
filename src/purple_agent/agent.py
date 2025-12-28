@@ -200,3 +200,14 @@ def start_purple_agent(
     )
 
     uvicorn.run(app.build(), host=host, port=port)
+
+
+if __name__ == "__main__":
+    import argparse
+
+    parser = argparse.ArgumentParser(description="Start purple agent server")
+    parser.add_argument("--host", default="localhost", help="Host to bind to")
+    parser.add_argument("--port", type=int, default=9002, help="Port to bind to")
+    args = parser.parse_args()
+
+    start_purple_agent(host=args.host, port=args.port)
