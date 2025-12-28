@@ -37,8 +37,8 @@ from agentbeats.green_executor import GreenAgent, GreenExecutor
 from agentbeats.models import EvalRequest
 from agentbeats.tool_provider import ToolProvider
 
-from src.utils.parse_tags import parse_tags
-from src.utils.gaia_loader import GAIADatasetLoader
+from utils.parse_tags import parse_tags
+from utils.gaia_loader import GAIADatasetLoader
 
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger("gaia_evaluator")

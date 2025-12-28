@@ -109,7 +109,7 @@ class PurpleAgentExecutor(AgentExecutor):
         messages.append({"role": "user", "content": user_input})
 
         # Multi-turn tool calling loop
-        max_iterations = 10
+        max_iterations = 30
         iteration = 0
 
         while iteration < max_iterations:

@@ -12,6 +12,9 @@ RUN \
     --mount=type=cache,target=/home/agentbeats/.cache/uv,uid=1000 \
     uv sync --no-dev
 
-ENTRYPOINT ["uv", "run", "src/green_agent/agent.py"]
+# Set PYTHONPATH so Python can find the src modules
+ENV PYTHONPATH=/home/agentbeats/gaia/src
+
+ENTRYPOINT ["uv", "run", "python", "src/green_agent/agent.py"]
 CMD ["--host", "0.0.0.0", "--port", "9001"]
 EXPOSE 9001

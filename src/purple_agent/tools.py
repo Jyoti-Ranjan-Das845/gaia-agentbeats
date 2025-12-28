@@ -5,7 +5,7 @@ from typing import Any, Dict
 from duckduckgo_search import DDGS
 
 
-def web_search(query: str, max_results: int = 5) -> str:
+def web_search(query: str, max_results: int = 10) -> str:
     """Search the web using DuckDuckGo.
 
     Args:
@@ -93,8 +93,8 @@ TOOL_DEFINITIONS = [
                     },
                     "max_results": {
                         "type": "integer",
-                        "description": "Maximum number of results (default: 5)",
-                        "default": 5,
+                        "description": "Maximum number of results (default: 10)",
+                        "default": 10,
                     },
                 },
                 "required": ["query"],
